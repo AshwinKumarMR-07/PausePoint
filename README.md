@@ -56,31 +56,31 @@ Instead of waiting until after financial loss occurs, PausePoint inspects suspic
 All screenshots below were captured directly from the live deployed application at [`https://pausepoint-b96b.onrender.com/`](https://pausepoint-b96b.onrender.com/).
 
 ### 1. Landing Page & Hook-Stage Overview
-![PausePoint Homepage showing Stop. Think. Verify. branding, hero section, instant sample scenarios, problem overview, and 3-step protection flow](screenshots/linkedin/01-pausepoint-homepage.png)
+![PausePoint Homepage showing Stop. Think. Verify. branding, hero section, instant sample scenarios, problem overview, and 3-step protection flow](screenshots/Image/01-pausepoint-homepage.png)
 *Deep-navy cybersecurity interface introducing PausePoint's "Stop. Think. Verify." interception workflow, active Indian threat coverage, and 1-click sample scam scenarios.*
 
 ---
 
 ### 2. AI Scam Analyzer & Results Dashboard
-![PausePoint Scam Analyzer Results Dashboard displaying critical risk gauge, threat classification, highlighted suspicious phrases, manipulation tactics, red flags, and safety actions](screenshots/linkedin/02-ai-scam-analyzer.png)
+![PausePoint Scam Analyzer Results Dashboard displaying critical risk gauge, threat classification, highlighted suspicious phrases, manipulation tactics, red flags, and safety actions](screenshots/Image/02-ai-scam-analyzer.png)
 *Results Dashboard analyzing a fake SBI PAN KYC suspension SMS (`93/100 CRITICAL RISK`), with inline clickable phrase highlighting, psychological manipulation intensity bars, suspicious indicators vs. verified boundaries, recommended actions, and safe non-engagement guidance. (Captured in transparent Demo Fallback Mode when the hosted Render region returned a Gemini API location precondition error; in supported regions, live `gemini-3.5-flash-lite` results display the `Live Gemini AI Analysis` badge.)*
 
 ---
 
 ### 3. URL Safety Checker — Suspicious Website
-![PausePoint URL Safety Checker inspecting http://sbi-kyc-update.example.com/verify and flagging High Structural Risk 66/100](screenshots/linkedin/03-suspicious-url-checker.png)
+![PausePoint URL Safety Checker inspecting http://sbi-kyc-update.example.com/verify and flagging High Structural Risk 66/100](screenshots/Image/03-suspicious-url-checker.png)
 *Lexical and structural inspection of `http://sbi-kyc-update.example.com/verify`, flagging unencrypted HTTP transport, possible State Bank of India (SBI) lookalike spoofing, and social-engineering lure keywords (`verify`) with a `66/100` High Structural Risk score.*
 
 ---
 
 ### 4. URL Safety Checker — Official Government Portal
-![PausePoint URL Safety Checker inspecting https://cybercrime.gov.in/ showing No Obvious Structural Red Flags and inspection boundary notice](screenshots/linkedin/04-official-url-checker.png)
+![PausePoint URL Safety Checker inspecting https://cybercrime.gov.in/ showing No Obvious Structural Red Flags and inspection boundary notice](screenshots/Image/04-official-url-checker.png)
 *Inspection of `https://cybercrime.gov.in/` returning `No Obvious Structural Red Flags` (`0/100`) alongside parsed URL components and the explicit limitation banner stating that structural checks alone do not prove a site is safe.*
 
 ---
 
 ### 5. Scam Awareness Center
-![PausePoint Scam Awareness Center showing six Indian scam defense playbooks and National Cyber Crime Helpline 1930](screenshots/linkedin/05-scam-awareness-center.png)
+![PausePoint Scam Awareness Center showing six Indian scam defense playbooks and National Cyber Crime Helpline 1930](screenshots/Image/05-scam-awareness-center.png)
 *Citizen defense playbooks covering Digital Arrest, Fake Bank/KYC, Courier & `.apk` Traps, Fake Jobs/Task Scams, VIP Stock/IPO/Crypto Scams, and Cloned-Voice Impersonation, paired with India's Cyber Crime Helpline (`1930`), `cybercrime.gov.in`, and `sancharsaathi.gov.in`.*
 
 ---
@@ -154,7 +154,7 @@ PausePoint/
 │   │   ├── types.ts                     # Zod request schemas & response interfaces
 │   │   └── index.ts                     # Express app, rate limiter, API endpoints, SPA static serving
 ├── screenshots/
-│   └── linkedin/                        # Captured live application screenshots
+│   └── Image/                           # Captured live application screenshots
 ├── .env.example                         # Environment variable template (empty secret placeholders)
 ├── .gitignore                           # Excludes .env, .env.local, node_modules, dist, logs
 ├── render.yaml                          # Render Web Service Blueprint
